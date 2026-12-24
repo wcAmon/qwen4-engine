@@ -11,7 +11,7 @@
 <text x="406.0" y="168.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">在 CPU 上做，微秒級</text>
 <rect x="560.0" y="100.0" width="368.0" height="86.0" rx="8" fill="#f4f5f7" stroke="#c2c2c2" stroke-width="1.2"/>
 <text x="744.0" y="130.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">③ 第一個被拒的位置</text>
-<text x="744.0" y="149.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">改從殘差分布 (p − q)⁺ 重抽一個 token;</text>
+<text x="744.0" y="149.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">改從殘差分布 (p − q)⁺ 重抽一個 token；</text>
 <text x="744.0" y="168.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">全數接受則從 p 多抽一個，等於白賺</text>
 <line x1="252.0" y1="143.0" x2="292.0" y2="143.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
 <line x1="516.0" y1="143.0" x2="556.0" y2="143.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>

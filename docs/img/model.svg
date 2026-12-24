@@ -17,8 +17,8 @@
 <text x="473.0" y="206.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">QSA (每 4 層的第 4 層)</text>
 <line x1="332.0" y1="163.0" x2="364.0" y2="153.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
 <line x1="332.0" y1="188.0" x2="364.0" y2="199.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
-<text x="594" y="156" font-size="12" font-weight="400" fill="#666666" text-anchor="start">線性注意力，狀態固定大小</text>
-<text x="594" y="206" font-size="12" font-weight="400" fill="#666666" text-anchor="start">稀疏注意力，有 KV cache</text>
+<text x="594" y="156" font-size="12" font-weight="400" fill="#666666" text-anchor="start">線性注意力，狀態固定</text>
+<text x="594" y="206" font-size="12" font-weight="400" fill="#666666" text-anchor="start">稀疏注意力 + KV cache</text>
 <path d="M473 222 V236 H284 V250" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
 <rect x="236.0" y="254.0" width="96.0" height="80.0" rx="8" fill="#f4f5f7" stroke="#c2c2c2" stroke-width="1.2"/>
 <text x="284.0" y="290.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">HC</text>
