@@ -84,3 +84,9 @@ tests/ref.sh A:4rm B:4 'B:4#2990/3'
 | `build/q4hold` | 開發用：常駐持有權重，設 `Q4_IPC=<把手檔>` 後 q4 約 0.6 秒啟動 |
 
 環境變數：`Q4_LR=0` 關閉低秩草稿頭；`Q4_PFW=0` 關閉 L2 預抓；`Q4_PARK` 調整等待路由時的提前預抓量（KiB）。
+
+## 授權
+
+本專案的程式碼與文件採用 [Apache License 2.0](LICENSE)。Copyright 2026 wcAmon。
+
+repo 不含模型權重。Qwen4-35B-A3B 與其 NVFP4 量化版由各自的作者以 Apache-2.0 釋出，請見模型頁面。
