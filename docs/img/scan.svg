@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" font-family="system-ui,-apple-system,'Segoe UI','PingFang TC','Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei',sans-serif" role="img"><title>把 GDN 的時間遞迴改寫成分塊三角系統</title><defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#666666"/></marker></defs><rect width="960" height="430" rx="10" fill="#ffffff"/>
+<text x="32" y="40" font-size="20" font-weight="600" fill="#191919" text-anchor="start">把 GDN 的時間遞迴改寫成分塊三角系統</text>
+<text x="32" y="64" font-size="13" font-weight="400" fill="#666666" text-anchor="start">32 個 token 一批。原本第 t 個 token 要等第 t−1 個算完；改寫後只剩 8 × 8 的對角塊需要依序處理。</text>
+<rect x="65.0" y="109.0" width="70.0" height="70.0" rx="3" fill="#f4f5f7"/>
+<path d="M66 110 V178 H134 Z" fill="#f47230" stroke="#f47230" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="137.0" y="109.0" width="70.0" height="70.0" rx="3" fill="#f4f5f7"/>
+<rect x="209.0" y="109.0" width="70.0" height="70.0" rx="3" fill="#f4f5f7"/>
+<rect x="281.0" y="109.0" width="70.0" height="70.0" rx="3" fill="#f4f5f7"/>
+<rect x="65.0" y="181.0" width="70.0" height="70.0" rx="3" fill="#257de0"/>
+<rect x="137.0" y="181.0" width="70.0" height="70.0" rx="3" fill="#f4f5f7"/>
+<path d="M138 182 V250 H206 Z" fill="#f47230" stroke="#f47230" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="209.0" y="181.0" width="70.0" height="70.0" rx="3" fill="#f4f5f7"/>
+<rect x="281.0" y="181.0" width="70.0" height="70.0" rx="3" fill="#f4f5f7"/>
+<rect x="65.0" y="253.0" width="70.0" height="70.0" rx="3" fill="#257de0"/>
+<rect x="137.0" y="253.0" width="70.0" height="70.0" rx="3" fill="#257de0"/>
+<rect x="209.0" y="253.0" width="70.0" height="70.0" rx="3" fill="#f4f5f7"/>
+<path d="M210 254 V322 H278 Z" fill="#f47230" stroke="#f47230" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="281.0" y="253.0" width="70.0" height="70.0" rx="3" fill="#f4f5f7"/>
+<rect x="65.0" y="325.0" width="70.0" height="70.0" rx="3" fill="#257de0"/>
+<rect x="137.0" y="325.0" width="70.0" height="70.0" rx="3" fill="#257de0"/>
+<rect x="209.0" y="325.0" width="70.0" height="70.0" rx="3" fill="#257de0"/>
+<rect x="281.0" y="325.0" width="70.0" height="70.0" rx="3" fill="#f4f5f7"/>
+<path d="M282 326 V394 H350 Z" fill="#f47230" stroke="#f47230" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="208" y="420" font-size="13" font-weight="400" fill="#666666" text-anchor="middle">(I + N) 矩陣，32 × 32</text>
+<text x="410" y="126" font-size="18" font-weight="600" fill="#191919" text-anchor="start" font-family="ui-monospace,Consolas,'Noto Sans Mono CJK TC',monospace">(I + N) · D = R</text>
+<text x="410" y="154" font-size="13" font-weight="400" fill="#666666" text-anchor="start">D 是 32 個 token 的狀態增量，N 由 K·Kᵀ、β、γ 算出。</text>
+<rect x="410.0" y="184.0" width="16.0" height="16.0" rx="3" fill="#f47230"/>
+<text x="436" y="197" font-size="14" font-weight="600" fill="#191919" text-anchor="start">對角塊：先求 8 × 8 的逆，再乘</text>
+<text x="436" y="218" font-size="13" font-weight="400" fill="#666666" text-anchor="start">真正依序的部分只剩這裡，可以提前備妥</text>
+<rect x="410.0" y="244.0" width="16.0" height="16.0" rx="3" fill="#257de0"/>
+<text x="436" y="257" font-size="14" font-weight="600" fill="#191919" text-anchor="start">非對角塊：一般矩陣乘法</text>
+<text x="436" y="278" font-size="13" font-weight="400" fill="#666666" text-anchor="start">交給 tensor core</text>
+<rect x="410.0" y="304.0" width="16.0" height="16.0" rx="3" fill="#f4f5f7" stroke="#c2c2c2" stroke-width="1"/>
+<text x="436" y="317" font-size="14" font-weight="600" fill="#191919" text-anchor="start">上三角：零，不必算</text>
+<text x="436" y="338" font-size="13" font-weight="400" fill="#666666" text-anchor="start">未來的 token 不影響過去</text>
+<text x="410" y="380" font-size="13" font-weight="400" fill="#666666" text-anchor="start">狀態本身也只在每批結束時更新一次：S ← g·S + Σ (衰減) · k · d</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" font-family="system-ui,-apple-system,'Segoe UI','PingFang TC','Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei',sans-serif" role="img"><title>處理 32K token 的提示,3.5 秒花在哪裡</title><defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#666666"/></marker></defs><rect width="960" height="470" rx="10" fill="#ffffff"/>
+<text x="32" y="40" font-size="20" font-weight="600" fill="#191919" text-anchor="start">處理 32K token 的提示，3.5 秒花在哪裡</text>
+<text x="32" y="64" font-size="13" font-weight="400" fill="#666666" text-anchor="start">批次前向各部分的時間 (ms)。沒有單一熱點，另有約 0.3 秒分散在未列出的小項目。</text>
+<line x1="180.0" y1="90.0" x2="180.0" y2="424.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="180.0" y="444" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">0</text>
+<line x1="368.6" y1="90.0" x2="368.6" y2="424.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="368.57142857142856" y="444" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">200</text>
+<line x1="557.1" y1="90.0" x2="557.1" y2="424.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="557.1428571428571" y="444" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">400</text>
+<line x1="745.7" y1="90.0" x2="745.7" y2="424.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="745.7142857142857" y="444" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">600</text>
+<text x="168" y="114" font-size="13" font-weight="400" fill="#191919" text-anchor="end">Hyper-connection</text>
+<path d="M180.0 98.0h608.9a4 4 0 0 1 4 4v14.0a4 4 0 0 1 -4 4h-608.9z" fill="#257de0"/>
+<text x="800.8571428571429" y="114" font-size="13" font-weight="600" fill="#191919" text-anchor="start">650</text>
+<text x="168" y="150" font-size="13" font-weight="400" fill="#191919" text-anchor="end">專家 gate/up</text>
+<path d="M180.0 134.0h467.4a4 4 0 0 1 4 4v14.0a4 4 0 0 1 -4 4h-467.4z" fill="#257de0"/>
+<text x="659.4285714285714" y="150" font-size="13" font-weight="600" fill="#191919" text-anchor="start">500</text>
+<text x="168" y="186" font-size="13" font-weight="400" fill="#191919" text-anchor="end">QSA 注意力</text>
+<path d="M180.0 170.0h401.4a4 4 0 0 1 4 4v14.0a4 4 0 0 1 -4 4h-401.4z" fill="#257de0"/>
+<text x="593.4285714285714" y="186" font-size="13" font-weight="600" fill="#191919" text-anchor="start">430</text>
+<text x="168" y="222" font-size="13" font-weight="400" fill="#191919" text-anchor="end">專家 down</text>
+<path d="M180.0 206.0h349.6a4 4 0 0 1 4 4v14.0a4 4 0 0 1 -4 4h-349.6z" fill="#257de0"/>
+<text x="541.5714285714286" y="222" font-size="13" font-weight="600" fill="#191919" text-anchor="start">375</text>
+<text x="168" y="258" font-size="13" font-weight="400" fill="#191919" text-anchor="end">GDN in_proj</text>
+<path d="M180.0 242.0h305.3a4 4 0 0 1 4 4v14.0a4 4 0 0 1 -4 4h-305.3z" fill="#257de0"/>
+<text x="497.25714285714287" y="258" font-size="13" font-weight="600" fill="#191919" text-anchor="start">328</text>
+<text x="168" y="294" font-size="13" font-weight="400" fill="#191919" text-anchor="end">GDN 時間遞迴</text>
+<path d="M180.0 278.0h283.6a4 4 0 0 1 4 4v14.0a4 4 0 0 1 -4 4h-283.6z" fill="#257de0"/>
+<text x="475.57142857142856" y="294" font-size="13" font-weight="600" fill="#191919" text-anchor="start">305</text>
+<text x="168" y="330" font-size="13" font-weight="400" fill="#191919" text-anchor="end">共享專家與路由</text>
+<path d="M180.0 314.0h198.7a4 4 0 0 1 4 4v14.0a4 4 0 0 1 -4 4h-198.7z" fill="#257de0"/>
+<text x="390.7142857142857" y="330" font-size="13" font-weight="600" fill="#191919" text-anchor="start">215</text>
+<text x="168" y="366" font-size="13" font-weight="400" fill="#191919" text-anchor="end">out_proj</text>
+<path d="M180.0 350.0h189.3a4 4 0 0 1 4 4v14.0a4 4 0 0 1 -4 4h-189.3z" fill="#257de0"/>
+<text x="381.2857142857143" y="366" font-size="13" font-weight="600" fill="#191919" text-anchor="start">205</text>
+<text x="168" y="402" font-size="13" font-weight="400" fill="#191919" text-anchor="end">QSA 投影與 KV</text>
+<path d="M180.0 386.0h146.9a4 4 0 0 1 4 4v14.0a4 4 0 0 1 -4 4h-146.9z" fill="#257de0"/>
+<text x="338.8571428571429" y="402" font-size="13" font-weight="600" fill="#191919" text-anchor="start">160</text>
+</svg>

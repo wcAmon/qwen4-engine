@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" width="960" height="270" font-family="system-ui,-apple-system,'Segoe UI','PingFang TC','Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei',sans-serif" role="img"><title>輸出頭:先用 INT4 粗篩,再用 BF16 精算</title><defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#666666"/></marker></defs><rect width="960" height="270" rx="10" fill="#ffffff"/>
+<text x="32" y="40" font-size="20" font-weight="600" fill="#191919" text-anchor="start">輸出頭：先用 INT4 粗篩，再用 BF16 精算</text>
+<text x="32" y="64" font-size="13" font-weight="400" fill="#666666" text-anchor="start">24.8 萬列的 BF16 矩陣有約 1 GB，全讀一遍要 4 ms。粗篩只讀四分之一，而且最後的 logits 仍是精確值。</text>
+<rect x="32.0" y="104.0" width="244.0" height="100.0" rx="8" fill="#e6f0fd" stroke="#257de0" stroke-width="1.2"/>
+<text x="154.0" y="141.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">INT4 全表掃描</text>
+<text x="154.0" y="160.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">248,320 列，約 246 MiB</text>
+<text x="154.0" y="179.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">得到近似分數</text>
+<rect x="328.0" y="104.0" width="264.0" height="100.0" rx="8" fill="#f4f5f7" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="460.0" y="141.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">直方圖取候選</text>
+<text x="460.0" y="160.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">以最高分為基準分成 256 格</text>
+<text x="460.0" y="179.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">累計到幾百個候選為止</text>
+<rect x="644.0" y="104.0" width="284.0" height="100.0" rx="8" fill="#dcf6f0" stroke="#00b894" stroke-width="1.2"/>
+<text x="786.0" y="141.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">BF16 原始列精算</text>
+<text x="786.0" y="160.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">每位置最多 512 列 × 4 KB</text>
+<text x="786.0" y="179.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">輸出的 logits 來自原始權重</text>
+<line x1="276.0" y1="154.0" x2="324.0" y2="154.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="592.0" y1="154.0" x2="640.0" y2="154.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="32" y="240" font-size="13" font-weight="400" fill="#666666" text-anchor="start">3,000 個位置的測試中，候選全部涵蓋了真正的最大值。</text>
+</svg>

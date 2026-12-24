@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 392" width="960" height="392" font-family="system-ui,-apple-system,'Segoe UI','PingFang TC','Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei',sans-serif" role="img"><title>每產生一步,要從記憶體讀約 2.8 GB</title><defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#666666"/></marker></defs><rect width="960" height="392" rx="10" fill="#ffffff"/>
+<text x="32" y="40" font-size="20" font-weight="600" fill="#191919" text-anchor="start">每產生一步，要從記憶體讀約 2.8 GB</text>
+<text x="32" y="64" font-size="13" font-weight="400" fill="#666666" text-anchor="start">主模型一次前向 (1 個位置、上下文 2K 以上) 各部分的讀取量，單位 MiB。由引擎的預抓區段表加總而得。</text>
+<line x1="240.0" y1="90.0" x2="240.0" y2="350.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="240.0" y="370" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">0</text>
+<line x1="376.4" y1="90.0" x2="376.4" y2="350.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="376.3636363636364" y="370" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">250</text>
+<line x1="512.7" y1="90.0" x2="512.7" y2="350.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="512.7272727272727" y="370" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">500</text>
+<line x1="649.1" y1="90.0" x2="649.1" y2="350.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="649.090909090909" y="370" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">750</text>
+<line x1="785.5" y1="90.0" x2="785.5" y2="350.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="785.4545454545454" y="370" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">1,000</text>
+<text x="228" y="113" font-size="13" font-weight="400" fill="#191919" text-anchor="end">GDN 層 × 30 (含遞迴狀態)</text>
+<path d="M240.0 98.0h575.8a4 4 0 0 1 4 4v14.0a4 4 0 0 1 -4 4h-575.8z" fill="#257de0"/>
+<text x="827.8181818181818" y="114" font-size="13" font-weight="600" fill="#191919" text-anchor="start">1,063</text>
+<text x="228" y="149" font-size="13" font-weight="400" fill="#191919" text-anchor="end">MoE 專家 (每層 8 個)</text>
+<path d="M240.0 134.0h290.5a4 4 0 0 1 4 4v14.0a4 4 0 0 1 -4 4h-290.5z" fill="#257de0"/>
+<text x="542.5454545454545" y="150" font-size="13" font-weight="600" fill="#191919" text-anchor="start">540</text>
+<text x="228" y="185" font-size="13" font-weight="400" fill="#191919" text-anchor="end">Hyper-connection</text>
+<path d="M240.0 170.0h188.5a4 4 0 0 1 4 4v14.0a4 4 0 0 1 -4 4h-188.5z" fill="#257de0"/>
+<text x="440.5454545454545" y="186" font-size="13" font-weight="600" fill="#191919" text-anchor="start">353</text>
+<text x="228" y="221" font-size="13" font-weight="400" fill="#191919" text-anchor="end">QSA 層 × 10 (含選中的 KV)</text>
+<path d="M240.0 206.0h155.8a4 4 0 0 1 4 4v14.0a4 4 0 0 1 -4 4h-155.8z" fill="#257de0"/>
+<text x="407.8181818181818" y="222" font-size="13" font-weight="600" fill="#191919" text-anchor="start">293</text>
+<text x="228" y="257" font-size="13" font-weight="400" fill="#191919" text-anchor="end">輸出頭 (INT4 粗篩表)</text>
+<path d="M240.0 242.0h130.2a4 4 0 0 1 4 4v14.0a4 4 0 0 1 -4 4h-130.2z" fill="#257de0"/>
+<text x="382.18181818181813" y="258" font-size="13" font-weight="600" fill="#191919" text-anchor="start">246</text>
+<text x="228" y="293" font-size="13" font-weight="400" fill="#191919" text-anchor="end">共享專家與路由</text>
+<path d="M240.0 278.0h74.5a4 4 0 0 1 4 4v14.0a4 4 0 0 1 -4 4h-74.5z" fill="#257de0"/>
+<text x="326.5454545454545" y="294" font-size="13" font-weight="600" fill="#191919" text-anchor="start">144</text>
+<text x="228" y="329" font-size="13" font-weight="400" fill="#191919" text-anchor="end">n-gram 投影 (PLE)</text>
+<path d="M240.0 314.0h6.9a4 4 0 0 1 4 4v14.0a4 4 0 0 1 -4 4h-6.9z" fill="#257de0"/>
+<text x="258.9090909090909" y="330" font-size="13" font-weight="600" fill="#191919" text-anchor="start">20</text>
+</svg>

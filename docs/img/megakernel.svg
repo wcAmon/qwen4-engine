@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" font-family="system-ui,-apple-system,'Segoe UI','PingFang TC','Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei',sans-serif" role="img"><title>用一個常駐 kernel 取代幾百次發射 (示意)</title><defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#666666"/></marker></defs><rect width="960" height="330" rx="10" fill="#ffffff"/>
+<text x="32" y="40" font-size="20" font-weight="600" fill="#191919" text-anchor="start">用一個常駐 kernel 取代幾百次發射 (示意)</text>
+<text x="32" y="64" font-size="13" font-weight="400" fill="#666666" text-anchor="start">一步有四百多個階段。階段之間的空檔從發射 kernel 的 2 µs 以上，縮短為全域 barrier 的約 0.7 µs。</text>
+<text x="32" y="116" font-size="14" font-weight="600" fill="#191919" text-anchor="start">每階段發射一個 kernel</text>
+<rect x="32.0" y="130.0" width="92.0" height="40.0" rx="4" fill="#e6f0fd" stroke="#257de0" stroke-width="1"/>
+<text x="78.0" y="155" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">HC</text>
+<rect x="126.0" y="130.0" width="56.0" height="40.0" rx="3" fill="#f47230"/>
+<rect x="184.0" y="130.0" width="60.0" height="40.0" rx="4" fill="#e6f0fd" stroke="#257de0" stroke-width="1"/>
+<text x="214.0" y="155" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">HC</text>
+<rect x="246.0" y="130.0" width="56.0" height="40.0" rx="3" fill="#f47230"/>
+<rect x="304.0" y="130.0" width="118.0" height="40.0" rx="4" fill="#e6f0fd" stroke="#257de0" stroke-width="1"/>
+<text x="363.0" y="155" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">in_proj</text>
+<rect x="424.0" y="130.0" width="56.0" height="40.0" rx="3" fill="#f47230"/>
+<rect x="482.0" y="130.0" width="74.0" height="40.0" rx="4" fill="#e6f0fd" stroke="#257de0" stroke-width="1"/>
+<text x="519.0" y="155" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">狀態</text>
+<rect x="558.0" y="130.0" width="56.0" height="40.0" rx="3" fill="#f47230"/>
+<rect x="616.0" y="130.0" width="104.0" height="40.0" rx="4" fill="#e6f0fd" stroke="#257de0" stroke-width="1"/>
+<text x="668.0" y="155" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">out_proj</text>
+<rect x="722.0" y="130.0" width="56.0" height="40.0" rx="3" fill="#f47230"/>
+<text x="32" y="222" font-size="14" font-weight="600" fill="#191919" text-anchor="start">單一 kernel + 裝置端 barrier</text>
+<rect x="32.0" y="236.0" width="92.0" height="40.0" rx="4" fill="#e6f0fd" stroke="#257de0" stroke-width="1"/>
+<text x="78.0" y="261" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">HC</text>
+<rect x="126.0" y="236.0" width="16.0" height="40.0" rx="3" fill="#f47230"/>
+<rect x="144.0" y="236.0" width="60.0" height="40.0" rx="4" fill="#e6f0fd" stroke="#257de0" stroke-width="1"/>
+<text x="174.0" y="261" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">HC</text>
+<rect x="206.0" y="236.0" width="16.0" height="40.0" rx="3" fill="#f47230"/>
+<rect x="224.0" y="236.0" width="118.0" height="40.0" rx="4" fill="#e6f0fd" stroke="#257de0" stroke-width="1"/>
+<text x="283.0" y="261" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">in_proj</text>
+<rect x="344.0" y="236.0" width="16.0" height="40.0" rx="3" fill="#f47230"/>
+<rect x="362.0" y="236.0" width="74.0" height="40.0" rx="4" fill="#e6f0fd" stroke="#257de0" stroke-width="1"/>
+<text x="399.0" y="261" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">狀態</text>
+<rect x="438.0" y="236.0" width="16.0" height="40.0" rx="3" fill="#f47230"/>
+<rect x="456.0" y="236.0" width="104.0" height="40.0" rx="4" fill="#e6f0fd" stroke="#257de0" stroke-width="1"/>
+<text x="508.0" y="261" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">out_proj</text>
+<rect x="562.0" y="236.0" width="16.0" height="40.0" rx="3" fill="#f47230"/>
+<line x1="588.0" y1="256.0" x2="772.0" y2="256.0" stroke="#666666" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="680" y="246" font-size="12" font-weight="400" fill="#666666" text-anchor="start">省下的時間</text>
+<rect x="32.0" y="298.0" width="12.0" height="12.0" rx="3" fill="#a9cbf5"/>
+<text x="50" y="308" font-size="13" font-weight="400" fill="#666666" text-anchor="start">計算</text>
+<rect x="92.0" y="298.0" width="12.0" height="12.0" rx="3" fill="#f47230"/>
+<text x="110" y="308" font-size="13" font-weight="400" fill="#666666" text-anchor="start">階段之間的空檔</text>
+</svg>

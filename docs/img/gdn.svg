@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" font-family="system-ui,-apple-system,'Segoe UI','PingFang TC','Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei',sans-serif" role="img"><title>GDN 狀態延後一步提交,推測失敗也不用回滾</title><defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#666666"/></marker></defs><rect width="960" height="400" rx="10" fill="#ffffff"/>
+<text x="32" y="40" font-size="20" font-weight="600" fill="#191919" text-anchor="start">GDN 狀態延後一步提交，推測失敗也不用回滾</text>
+<text x="32" y="64" font-size="13" font-weight="400" fill="#666666" text-anchor="start">遞迴狀態一旦更新就回不去。做法是先把更新「掛起」，等下一步知道哪些草稿成立再折入。</text>
+<rect x="32.0" y="100.0" width="250.0" height="74.0" rx="8" fill="#e6f0fd" stroke="#257de0" stroke-width="1.2"/>
+<text x="157.0" y="133.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">步驟 t</text>
+<text x="157.0" y="152.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">算 4 個位置：1 個已確定 + 3 個草稿</text>
+<line x1="282.0" y1="137.0" x2="330.0" y2="137.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="334" y="104" font-size="13" font-weight="400" fill="#666666" text-anchor="start">掛起的更新 (每個位置一筆)</text>
+<rect x="334.0" y="114.0" width="80.0" height="44.0" rx="6" fill="#dcf6f0" stroke="#00b894" stroke-width="1.2"/>
+<text x="374" y="141" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">確定</text>
+<rect x="422.0" y="114.0" width="80.0" height="44.0" rx="6" fill="#dcf6f0" stroke="#00b894" stroke-width="1.2"/>
+<text x="462" y="141" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">草稿 1</text>
+<rect x="510.0" y="114.0" width="80.0" height="44.0" rx="6" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="550" y="141" font-size="13" font-weight="400" fill="#666666" text-anchor="middle">草稿 2</text>
+<rect x="598.0" y="114.0" width="80.0" height="44.0" rx="6" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="638" y="141" font-size="13" font-weight="400" fill="#666666" text-anchor="middle">草稿 3</text>
+<text x="462" y="180" font-size="13" font-weight="400" fill="#191919" text-anchor="middle">✓ 驗證後成立</text>
+<text x="594" y="180" font-size="13" font-weight="400" fill="#666666" text-anchor="middle">✗ 直接丟棄</text>
+<rect x="32.0" y="262.0" width="250.0" height="90.0" rx="8" fill="#f4f5f7" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="157.0" y="294.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">狀態 S (每層 2 MiB)</text>
+<text x="157.0" y="313.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">存的是「上一步之前」的值</text>
+<text x="157.0" y="332.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">本來就得從 DRAM 讀一次</text>
+<rect x="400.0" y="262.0" width="250.0" height="90.0" rx="8" fill="#e6f0fd" stroke="#257de0" stroke-width="1.2"/>
+<text x="525.0" y="294.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">步驟 t + 1</text>
+<text x="525.0" y="313.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">① 折入成立的 2 筆，寫回 S</text>
+<text x="525.0" y="332.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">② 用新的 S 算下 N 個位置</text>
+<line x1="282.0" y1="307.0" x2="396.0" y2="307.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M418 190 V232 H500 V258" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="690" y="290" font-size="13" font-weight="400" fill="#191919" text-anchor="start">折入與讀取是同一趟：</text>
+<text x="690" y="311" font-size="13" font-weight="400" fill="#191919" text-anchor="start">S 每步只讀一次、寫一次，</text>
+<text x="690" y="332" font-size="13" font-weight="400" fill="#191919" text-anchor="start">沒有快照，也沒有重算。</text>
+</svg>

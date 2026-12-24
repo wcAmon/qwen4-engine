@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="system-ui,-apple-system,'Segoe UI','PingFang TC','Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei',sans-serif" role="img"><title>預抓可以領先多遠?實測 L2 的保存能力</title><defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#666666"/></marker></defs><rect width="960" height="420" rx="10" fill="#ffffff"/>
+<text x="32" y="40" font-size="20" font-weight="600" fill="#191919" text-anchor="start">預抓可以領先多遠？實測 L2 的保存能力</text>
+<text x="32" y="64" font-size="13" font-weight="400" fill="#666666" text-anchor="start">先讀 A，再讀 B MiB 的其他資料，然後重讀 A。縱軸是重讀 A 的頻寬 (GB/s)；掉到約 250 表示已被擠回 DRAM。</text>
+<line x1="84.0" y1="356.0" x2="904.0" y2="356.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="74" y="360.0" font-size="12" font-weight="400" fill="#666666" text-anchor="end">0</text>
+<line x1="84.0" y1="297.0" x2="904.0" y2="297.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="74" y="301.0" font-size="12" font-weight="400" fill="#666666" text-anchor="end">500</text>
+<line x1="84.0" y1="238.0" x2="904.0" y2="238.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="74" y="242.0" font-size="12" font-weight="400" fill="#666666" text-anchor="end">1,000</text>
+<line x1="84.0" y1="179.0" x2="904.0" y2="179.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="74" y="183.0" font-size="12" font-weight="400" fill="#666666" text-anchor="end">1,500</text>
+<line x1="84.0" y1="120.0" x2="904.0" y2="120.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="74" y="124.0" font-size="12" font-weight="400" fill="#666666" text-anchor="end">2,000</text>
+<text x="84.0" y="376" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">0</text>
+<text x="186.5" y="376" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">8</text>
+<text x="289.0" y="376" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">16</text>
+<text x="391.5" y="376" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">24</text>
+<text x="494.0" y="376" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">32</text>
+<text x="699.0" y="376" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">48</text>
+<text x="904.0" y="376" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">64</text>
+<text x="494.0" y="400" font-size="13" font-weight="400" fill="#666666" text-anchor="middle">中間另外讀了多少資料 B (MiB)</text>
+<rect x="84.0" y="86.0" width="12.0" height="12.0" rx="3" fill="#257de0"/>
+<text x="102" y="96" font-size="13" font-weight="400" fill="#666666" text-anchor="start">A = 4 MiB</text>
+<rect x="184.6" y="86.0" width="12.0" height="12.0" rx="3" fill="#f47230"/>
+<text x="202.60000000000002" y="96" font-size="13" font-weight="400" fill="#666666" text-anchor="start">A = 8 MiB</text>
+<rect x="285.2" y="86.0" width="12.0" height="12.0" rx="3" fill="#00b894"/>
+<text x="303.20000000000005" y="96" font-size="13" font-weight="400" fill="#666666" text-anchor="start">A = 12 MiB</text>
+<path d="M84.0 184.2 L135.2 184.2 L186.5 186.1 L237.8 184.2 L289.0 182.2 L391.5 324.3 L494.0 326.7 L699.0 326.9 L904.0 326.9" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="84.0" cy="184.2" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="135.2" cy="184.2" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="186.5" cy="186.1" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="237.8" cy="184.2" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="289.0" cy="182.2" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="391.5" cy="324.3" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="494.0" cy="326.7" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="699.0" cy="326.9" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="904.0" cy="326.9" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<path d="M84.0 153.9 L135.2 157.8 L186.5 155.2 L237.8 156.5 L289.0 282.8 L391.5 325.8 L494.0 325.8 L699.0 325.8 L904.0 325.9" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="84.0" cy="153.9" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="135.2" cy="157.8" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="186.5" cy="155.2" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="237.8" cy="156.5" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="289.0" cy="282.8" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="391.5" cy="325.8" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="494.0" cy="325.8" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="699.0" cy="325.8" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="904.0" cy="325.9" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<path d="M84.0 140.2 L135.2 142.2 L186.5 141.2 L237.8 283.2 L289.0 323.4 L391.5 325.7 L494.0 325.9 L699.0 325.8 L904.0 326.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="84.0" cy="140.2" r="4.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="135.2" cy="142.2" r="4.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="186.5" cy="141.2" r="4.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="237.8" cy="283.2" r="4.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="289.0" cy="323.4" r="4.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="391.5" cy="325.7" r="4.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="494.0" cy="325.9" r="4.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="699.0" cy="325.8" r="4.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="904.0" cy="326.0" r="4.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<line x1="391.5" y1="120.0" x2="391.5" y2="356.0" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="399.5" y="137.7" font-size="12" font-weight="400" fill="#666666" text-anchor="start">L2 總容量 24 MiB</text>
+</svg>

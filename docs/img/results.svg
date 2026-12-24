@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" font-family="system-ui,-apple-system,'Segoe UI','PingFang TC','Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei',sans-serif" role="img"><title>同一台機器、同一組提示、單一請求</title><defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#666666"/></marker></defs><rect width="960" height="400" rx="10" fill="#ffffff"/>
+<text x="32" y="40" font-size="20" font-weight="600" fill="#191919" text-anchor="start">同一台機器、同一組提示、單一請求</text>
+<text x="32" y="64" font-size="13" font-weight="400" fill="#666666" text-anchor="start">左：解碼速度，越長越好。右：送出提示到第一個字的時間，越短越好。</text>
+<rect x="32.0" y="86.0" width="12.0" height="12.0" rx="3" fill="#257de0"/>
+<text x="50" y="96" font-size="13" font-weight="400" fill="#666666" text-anchor="start">本引擎</text>
+<rect x="105.0" y="86.0" width="12.0" height="12.0" rx="3" fill="#f47230"/>
+<text x="123" y="96" font-size="13" font-weight="400" fill="#666666" text-anchor="start">vLLM</text>
+<text x="32" y="136" font-size="14" font-weight="600" fill="#191919" text-anchor="start">解碼速度 (tok/s)</text>
+<text x="138" y="184" font-size="13" font-weight="400" fill="#191919" text-anchor="end">greedy</text>
+<path d="M150.0 158.0h243.0a4 4 0 0 1 4 4v12.0a4 4 0 0 1 -4 4h-243.0z" fill="#257de0"/>
+<text x="405.0" y="173" font-size="13" font-weight="600" fill="#191919" text-anchor="start">114</text>
+<path d="M150.0 180.0h90.2a4 4 0 0 1 4 4v12.0a4 4 0 0 1 -4 4h-90.2z" fill="#f47230"/>
+<text x="252.25" y="195" font-size="13" font-weight="400" fill="#191919" text-anchor="start">43.5</text>
+<text x="138" y="262" font-size="13" font-weight="400" fill="#191919" text-anchor="end">temperature 1</text>
+<path d="M150.0 236.0h240.8a4 4 0 0 1 4 4v12.0a4 4 0 0 1 -4 4h-240.8z" fill="#257de0"/>
+<text x="402.8333333333333" y="251" font-size="13" font-weight="600" fill="#191919" text-anchor="start">113</text>
+<path d="M150.0 258.0h86.8a4 4 0 0 1 4 4v12.0a4 4 0 0 1 -4 4h-86.8z" fill="#f47230"/>
+<text x="248.7833333333333" y="273" font-size="13" font-weight="400" fill="#191919" text-anchor="start">41.9</text>
+<line x1="150.0" y1="150.0" x2="150.0" y2="290.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="500" y="136" font-size="14" font-weight="600" fill="#191919" text-anchor="start">首字時間 (秒)</text>
+<text x="578" y="182" font-size="13" font-weight="400" fill="#191919" text-anchor="end">2K token</text>
+<path d="M590.0 158.0h1.8a1.8125 1.8125 0 0 1 1.8125 1.8125v14.4a1.8125 1.8125 0 0 1 -1.8125 1.8125h-1.8z" fill="#257de0"/>
+<text x="601.625" y="172" font-size="13" font-weight="600" fill="#191919" text-anchor="start">0.25</text>
+<path d="M590.0 178.0h2.9a2.9000000000000004 2.9000000000000004 0 0 1 2.9000000000000004 2.9000000000000004v12.2a2.9000000000000004 2.9000000000000004 0 0 1 -2.9000000000000004 2.9000000000000004h-2.9z" fill="#f47230"/>
+<text x="603.8" y="192" font-size="13" font-weight="400" fill="#191919" text-anchor="start">0.40</text>
+<text x="578" y="238" font-size="13" font-weight="400" fill="#191919" text-anchor="end">8K token</text>
+<path d="M590.0 214.0h8.6a4 4 0 0 1 4 4v10.0a4 4 0 0 1 -4 4h-8.6z" fill="#257de0"/>
+<text x="610.615" y="228" font-size="13" font-weight="600" fill="#191919" text-anchor="start">0.87</text>
+<path d="M590.0 234.0h19.8a4 4 0 0 1 4 4v10.0a4 4 0 0 1 -4 4h-19.8z" fill="#f47230"/>
+<text x="621.78" y="248" font-size="13" font-weight="400" fill="#191919" text-anchor="start">1.64</text>
+<text x="578" y="294" font-size="13" font-weight="400" fill="#191919" text-anchor="end">32K token</text>
+<path d="M590.0 270.0h48.2a4 4 0 0 1 4 4v10.0a4 4 0 0 1 -4 4h-48.2z" fill="#257de0"/>
+<text x="650.2" y="284" font-size="13" font-weight="600" fill="#191919" text-anchor="start">3.6</text>
+<path d="M590.0 290.0h84.4a4 4 0 0 1 4 4v10.0a4 4 0 0 1 -4 4h-84.4z" fill="#f47230"/>
+<text x="686.45" y="304" font-size="13" font-weight="400" fill="#191919" text-anchor="start">6.1</text>
+<text x="578" y="350" font-size="13" font-weight="400" fill="#191919" text-anchor="end">98K token</text>
+<path d="M590.0 326.0h170.0a4 4 0 0 1 4 4v10.0a4 4 0 0 1 -4 4h-170.0z" fill="#257de0"/>
+<text x="772.0" y="340" font-size="13" font-weight="600" fill="#191919" text-anchor="start">12.0</text>
+<path d="M590.0 346.0h270.0a4 4 0 0 1 4 4v10.0a4 4 0 0 1 -4 4h-270.0z" fill="#f47230"/>
+<text x="872.05" y="360" font-size="13" font-weight="400" fill="#191919" text-anchor="start">18.9</text>
+<line x1="590.0" y1="150.0" x2="590.0" y2="372.0" stroke="#c2c2c2" stroke-width="1"/>
+</svg>

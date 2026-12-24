@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" font-family="system-ui,-apple-system,'Segoe UI','PingFang TC','Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei',sans-serif" role="img"><title>Qwen4-35B-A3B 的一次前向</title><defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#666666"/></marker></defs><rect width="960" height="470" rx="10" fill="#ffffff"/>
+<text x="32" y="40" font-size="20" font-weight="600" fill="#191919" text-anchor="start">Qwen4-35B-A3B 的一次前向</text>
+<text x="32" y="64" font-size="13" font-weight="400" fill="#666666" text-anchor="start">殘差流有 4 條，每個子層前後都由 hyper-connection (HC) 混合與寫回。</text>
+<rect x="32.0" y="100.0" width="150.0" height="66.0" rx="8" fill="#f4f5f7" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="107.0" y="129.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">詞嵌入</text>
+<text x="107.0" y="148.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">複製成 4 條流</text>
+<line x1="182.0" y1="133.0" x2="214.0" y2="133.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="218.0" y="88.0" width="520.0" height="262.0" rx="10" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="234" y="112" font-size="14" font-weight="600" fill="#191919" text-anchor="start">× 40 層</text>
+<text x="722" y="112" font-size="12" font-weight="400" fill="#666666" text-anchor="end">第 1 層之前另外注入 n-gram 特徵 (PLE)</text>
+<rect x="236.0" y="130.0" width="96.0" height="92.0" rx="8" fill="#f4f5f7" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="284.0" y="172.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">HC</text>
+<text x="284.0" y="191.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">4 → 1 混合</text>
+<rect x="368.0" y="130.0" width="210.0" height="42.0" rx="8" fill="#e6f0fd" stroke="#257de0" stroke-width="1.2"/>
+<text x="473.0" y="156.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">GDN (30 層)</text>
+<rect x="368.0" y="180.0" width="210.0" height="42.0" rx="8" fill="#dcf6f0" stroke="#00b894" stroke-width="1.2"/>
+<text x="473.0" y="206.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">QSA (每 4 層的第 4 層)</text>
+<line x1="332.0" y1="163.0" x2="364.0" y2="153.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="332.0" y1="188.0" x2="364.0" y2="199.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="594" y="156" font-size="12" font-weight="400" fill="#666666" text-anchor="start">線性注意力，狀態固定大小</text>
+<text x="594" y="206" font-size="12" font-weight="400" fill="#666666" text-anchor="start">稀疏注意力，有 KV cache</text>
+<path d="M473 222 V236 H284 V250" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<rect x="236.0" y="254.0" width="96.0" height="80.0" rx="8" fill="#f4f5f7" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="284.0" y="290.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">HC</text>
+<text x="284.0" y="309.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">4 → 1 混合</text>
+<rect x="368.0" y="254.0" width="210.0" height="80.0" rx="8" fill="#fdebe1" stroke="#f47230" stroke-width="1.2"/>
+<text x="473.0" y="281.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">MoE</text>
+<text x="473.0" y="300.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">256 選 8 專家 (NVFP4)</text>
+<text x="473.0" y="319.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">+ 1 個共享專家</text>
+<line x1="332.0" y1="294.0" x2="364.0" y2="294.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="594" y="290" font-size="12" font-weight="400" fill="#666666" text-anchor="start">每步只碰約 3% 的專家</text>
+<text x="594" y="308" font-size="12" font-weight="400" fill="#666666" text-anchor="start">但選到誰要算完才知道</text>
+<path d="M738 219 H760" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<rect x="764.0" y="180.0" width="164.0" height="80.0" rx="8" fill="#f4f5f7" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="846.0" y="216.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">HC 混合 → 輸出頭</text>
+<text x="846.0" y="235.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">248,320 個候選 token</text>
+<rect x="236.0" y="384.0" width="342.0" height="56.0" rx="8" fill="#dcf6f0" stroke="#00b894" stroke-width="1.2"/>
+<text x="407.0" y="408.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">MTP 層 (QSA + MoE)</text>
+<text x="407.0" y="427.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">拿最後的隱藏狀態與新 token，猜再下一個 token</text>
+<path d="M846 260 V412 H582" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="836" y="402" font-size="12" font-weight="400" fill="#666666" text-anchor="end">推測解碼用的草稿來源</text>
+</svg>

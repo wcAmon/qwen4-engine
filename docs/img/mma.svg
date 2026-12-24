@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250" font-family="system-ui,-apple-system,'Segoe UI','PingFang TC','Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei',sans-serif" role="img"><title>不解壓縮,直接用低精度算</title><defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#666666"/></marker></defs><rect width="960" height="250" rx="10" fill="#ffffff"/>
+<text x="32" y="40" font-size="20" font-weight="600" fill="#191919" text-anchor="start">不解壓縮，直接用低精度算</text>
+<text x="32" y="64" font-size="13" font-weight="400" fill="#666666" text-anchor="start">單一 GB10 上 tensor core 的實測峰值 (TMAC/s)。權重越窄，一條指令涵蓋的欄數越多。</text>
+<text x="238" y="116" font-size="13" font-weight="400" fill="#191919" text-anchor="end">BF16 (m16n8k16)</text>
+<path d="M250.0 100.0h134.8a4 4 0 0 1 4 4v14.0a4 4 0 0 1 -4 4h-134.8z" fill="#257de0"/>
+<text x="396.75384615384615" y="116" font-size="13" font-weight="600" fill="#191919" text-anchor="start">62.2</text>
+<text x="238" y="158" font-size="13" font-weight="400" fill="#191919" text-anchor="end">MXFP8 (m16n8k32)</text>
+<path d="M250.0 142.0h273.3a4 4 0 0 1 4 4v14.0a4 4 0 0 1 -4 4h-273.3z" fill="#257de0"/>
+<text x="535.2846153846153" y="158" font-size="13" font-weight="600" fill="#191919" text-anchor="start">124.3</text>
+<text x="238" y="200" font-size="13" font-weight="400" fill="#191919" text-anchor="end">NVFP4 (m16n8k64)</text>
+<path d="M250.0 184.0h550.8a4 4 0 0 1 4 4v14.0a4 4 0 0 1 -4 4h-550.8z" fill="#257de0"/>
+<text x="812.7923076923076" y="200" font-size="13" font-weight="600" fill="#191919" text-anchor="start">248.7</text>
+<line x1="250.0" y1="90.0" x2="250.0" y2="222.0" stroke="#c2c2c2" stroke-width="1"/>
+</svg>

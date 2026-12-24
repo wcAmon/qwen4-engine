@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" font-family="system-ui,-apple-system,'Segoe UI','PingFang TC','Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei',sans-serif" role="img"><title>一次多算幾個位置,幾乎不用多搬權重</title><defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#666666"/></marker></defs><rect width="960" height="360" rx="10" fill="#ffffff"/>
+<text x="32" y="40" font-size="20" font-weight="600" fill="#191919" text-anchor="start">一次多算幾個位置，幾乎不用多搬權重</text>
+<text x="32" y="64" font-size="13" font-weight="400" fill="#666666" text-anchor="start">主模型前向的實測時間 (ms)。稠密權重只從 DRAM 讀一次，就能給 N 個位置用。</text>
+<text x="40" y="100" font-size="14" font-weight="600" fill="#191919" text-anchor="start">每一步</text>
+<line x1="84.0" y1="300.0" x2="444.0" y2="300.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="74" y="304.0" font-size="12" font-weight="400" fill="#666666" text-anchor="end">0</text>
+<line x1="84.0" y1="256.0" x2="444.0" y2="256.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="74" y="260.0" font-size="12" font-weight="400" fill="#666666" text-anchor="end">5</text>
+<line x1="84.0" y1="212.0" x2="444.0" y2="212.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="74" y="216.0" font-size="12" font-weight="400" fill="#666666" text-anchor="end">10</text>
+<line x1="84.0" y1="168.0" x2="444.0" y2="168.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="74" y="172.0" font-size="12" font-weight="400" fill="#666666" text-anchor="end">15</text>
+<line x1="84.0" y1="124.0" x2="444.0" y2="124.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="74" y="128.0" font-size="12" font-weight="400" fill="#666666" text-anchor="end">20</text>
+<path d="M118.0 300.0v-118.3a4 4 0 0 1 4 -4h16.0a4 4 0 0 1 4 4v118.3z" fill="#257de0"/>
+<text x="130" y="169.68" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">13.9</text>
+<text x="130" y="320" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">N = 1</text>
+<path d="M204.0 300.0v-134.2a4 4 0 0 1 4 -4h16.0a4 4 0 0 1 4 4v134.2z" fill="#257de0"/>
+<text x="216" y="153.84" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">15.7</text>
+<text x="216" y="320" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">N = 2</text>
+<path d="M290.0 300.0v-150.0a4 4 0 0 1 4 -4h16.0a4 4 0 0 1 4 4v150.0z" fill="#257de0"/>
+<text x="302" y="138.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">17.5</text>
+<text x="302" y="320" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">N = 3</text>
+<path d="M376.0 300.0v-162.3a4 4 0 0 1 4 -4h16.0a4 4 0 0 1 4 4v162.3z" fill="#257de0"/>
+<text x="388" y="125.68" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">18.9</text>
+<text x="388" y="320" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">N = 4</text>
+<text x="490" y="100" font-size="14" font-weight="600" fill="#191919" text-anchor="start">平均每個位置</text>
+<line x1="534.0" y1="300.0" x2="894.0" y2="300.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="524" y="304.0" font-size="12" font-weight="400" fill="#666666" text-anchor="end">0</text>
+<line x1="534.0" y1="256.0" x2="894.0" y2="256.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="524" y="260.0" font-size="12" font-weight="400" fill="#666666" text-anchor="end">5</text>
+<line x1="534.0" y1="212.0" x2="894.0" y2="212.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="524" y="216.0" font-size="12" font-weight="400" fill="#666666" text-anchor="end">10</text>
+<line x1="534.0" y1="168.0" x2="894.0" y2="168.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="524" y="172.0" font-size="12" font-weight="400" fill="#666666" text-anchor="end">15</text>
+<line x1="534.0" y1="124.0" x2="894.0" y2="124.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="524" y="128.0" font-size="12" font-weight="400" fill="#666666" text-anchor="end">20</text>
+<path d="M568.0 300.0v-118.3a4 4 0 0 1 4 -4h16.0a4 4 0 0 1 4 4v118.3z" fill="#257de0"/>
+<text x="580" y="169.68" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">13.9</text>
+<text x="580" y="320" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">N = 1</text>
+<path d="M654.0 300.0v-65.5a4 4 0 0 1 4 -4h16.0a4 4 0 0 1 4 4v65.5z" fill="#257de0"/>
+<text x="666" y="222.48" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">7.9</text>
+<text x="666" y="320" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">N = 2</text>
+<path d="M740.0 300.0v-47.0a4 4 0 0 1 4 -4h16.0a4 4 0 0 1 4 4v47.0z" fill="#257de0"/>
+<text x="752" y="240.96" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">5.8</text>
+<text x="752" y="320" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">N = 3</text>
+<path d="M826.0 300.0v-37.4a4 4 0 0 1 4 -4h16.0a4 4 0 0 1 4 4v37.4z" fill="#257de0"/>
+<text x="838" y="250.64" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">4.7</text>
+<text x="838" y="320" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">N = 4</text>
+</svg>

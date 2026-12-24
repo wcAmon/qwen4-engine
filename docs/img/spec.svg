@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" font-family="system-ui,-apple-system,'Segoe UI','PingFang TC','Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei',sans-serif" role="img"><title>推測解碼的一輪</title><defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#666666"/></marker></defs><rect width="960" height="430" rx="10" fill="#ffffff"/>
+<text x="32" y="40" font-size="20" font-weight="600" fill="#191919" text-anchor="start">推測解碼的一輪</text>
+<text x="32" y="64" font-size="13" font-weight="400" fill="#666666" text-anchor="start">驗證採拒絕取樣，輸出的機率分布和一次產生一個 token 相同。</text>
+<rect x="32.0" y="100.0" width="220.0" height="86.0" rx="8" fill="#e6f0fd" stroke="#257de0" stroke-width="1.2"/>
+<text x="142.0" y="130.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">① 主模型</text>
+<text x="142.0" y="149.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">輸入 1 個確定 token + k 個草稿</text>
+<text x="142.0" y="168.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">13.9–18.9 ms</text>
+<rect x="296.0" y="100.0" width="220.0" height="86.0" rx="8" fill="#f4f5f7" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="406.0" y="130.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">② 逐一驗證草稿</text>
+<text x="406.0" y="149.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">以 min(1, p/q) 的機率接受</text>
+<text x="406.0" y="168.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">在 CPU 上做，微秒級</text>
+<rect x="560.0" y="100.0" width="368.0" height="86.0" rx="8" fill="#f4f5f7" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="744.0" y="130.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">③ 第一個被拒的位置</text>
+<text x="744.0" y="149.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">改從殘差分布 (p − q)⁺ 重抽一個 token;</text>
+<text x="744.0" y="168.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">全數接受則從 p 多抽一個，等於白賺</text>
+<line x1="252.0" y1="143.0" x2="292.0" y2="143.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="516.0" y1="143.0" x2="556.0" y2="143.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="560.0" y="262.0" width="368.0" height="86.0" rx="8" fill="#dcf6f0" stroke="#00b894" stroke-width="1.2"/>
+<text x="744.0" y="292.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">④ MTP 起草</text>
+<text x="744.0" y="311.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">一個草稿約 0.7 ms</text>
+<text x="744.0" y="330.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">順便替剛成立的位置補上 MTP 的 KV</text>
+<line x1="744.0" y1="186.0" x2="744.0" y2="258.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="236.0" y="262.0" width="280.0" height="86.0" rx="8" fill="#fdebe1" stroke="#f47230" stroke-width="1.2"/>
+<text x="376.0" y="292.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">⑤ 值得再猜一個嗎？</text>
+<text x="376.0" y="311.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">成立機率 × 每 token 時間</text>
+<text x="376.0" y="330.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">&gt; 多一個位置的成本 1.7 ms</text>
+<line x1="560.0" y1="305.0" x2="520.0" y2="305.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M376 348 V384 H744 V352" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="560" y="402" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">值得：用草稿接著猜下一個 (最多 3 個)</text>
+<path d="M236 305 H142 V190" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="130" y="250" font-size="12" font-weight="400" fill="#666666" text-anchor="end">不值得</text>
+</svg>

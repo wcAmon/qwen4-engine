@@ -1,0 +1,7 @@
+Write a Python function to merge two sorted linked lists.
+---
+請用繁體中文解釋為什麼天空是藍色的，並說明日落時為什麼會變紅。
+---
+A train leaves at 3:15 pm traveling 80 km/h. Another leaves the same station at 4:00 pm traveling 110 km/h in the same direction. When does the second train catch up?
+---
+寫一篇關於台灣夜市的短文，大約三百字。
